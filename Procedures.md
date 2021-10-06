@@ -7,6 +7,7 @@ copy file from user to repository
 ### Serve file from repository
 * watch only (_set to read only_)
 * modify **CHECK OUT**
+  * Add information to database who uses this file
 ### Release
 ## mark data as released
 * write information to database
