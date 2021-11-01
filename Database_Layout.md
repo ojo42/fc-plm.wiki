@@ -1,0 +1,20 @@
+# Database layout
+
+All tables in a database begin with an autoincrement, unique integer.
+
+These are to be used in lookup tables.
+
+The main tables should be
+* PART
+  * Documents belonging to parts
+  * Material 
+  * Standards
+  * Treatment to part like hardening, coating
+  * Datasheets - if the part is bought or other information necessary to describe the part 
+* Users
+* Quality related data
+  * Measurement
+  * Directions
+* Business data
+  * Price of Material
+  * Price for Manufacturing (_It could be necessary to have a set of information about human and machine resources which is actually out of scope of this Project_)
