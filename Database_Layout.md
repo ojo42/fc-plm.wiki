@@ -13,6 +13,10 @@ The main tables should be
   * Datasheets - if the part is bought or other information necessary to describe the part 
   * Version
   * User information
+  * Active or obsolete
+  * Product-flag
+* Product (_a product is handled as a part, except that it is the organisational header of a BOM_)  
+
 * Users
   * Name
   * Function
@@ -28,3 +32,4 @@ The main tables should be
 * Business data
   * Price of Material
   * Price for Manufacturing (_It could be necessary to have a set of information about human and machine resources which is actually out of scope of this Project_)
+  * Delivery time / Time to manufacture
