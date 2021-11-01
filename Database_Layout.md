@@ -11,7 +11,17 @@ The main tables should be
   * Standards
   * Treatment to part like hardening, coating
   * Datasheets - if the part is bought or other information necessary to describe the part 
+  * Version
+  * User information
 * Users
+  * Name
+  * Function
+  * Rights
+    * Read only
+    * Read and write
+    * Release
+    * Withdraw
+    * Delete _(No data will be really deleted, but marked as deleted)_
 * Quality related data
   * Measurement
   * Directions
