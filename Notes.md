@@ -13,5 +13,7 @@ The user has no permission to access data directly.
 
 Writing Code:  
 the goal is to have a software which is usable and maintainable and easy to read/well documented source code.  
-It should not be _"fancy"_ but easy to use -> _keyboard before mouse_.  
+It should not be _"fancy"_ but easy to use -> _keyboard before mouse_.  (_See PEP8 as guide_)
 Whenever possible the use of third party products, like frameworks, should be avoided.
+
+As a graphical interface (while developing) to PostgreSQL use [Barkeeper](https://www.beekeeperstudio.io/) ??
